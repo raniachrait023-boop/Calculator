@@ -19,6 +19,7 @@ Application Android développée en Java permettant d'effectuer des calculs simp
 ## Installation
 
 1. Cloner le dépôt.
+ git clone https://github.com/Calculator.git
 2. Ouvrir le projet dans Android Studio.
 3. Exécuter l'application.
 
